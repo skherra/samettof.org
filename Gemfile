@@ -8,6 +8,6 @@ gem "jekyll"
 
 gem "webrick", "~> 1.8"
 
-gem "json", "~> 3.2"
+gem "json", "~> 3.3"
 
 gem "html-proofer"
